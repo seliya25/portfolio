@@ -1,0 +1,252 @@
+@import "tailwindcss";
+
+@layer theme {
+    :root {
+        /* to use in background  */
+        --color-midnightBlue: #0A1931;
+        /* to use in Section backgrounds (cards on dark) Light highlights Subtle borders */
+        --color-skyBlue: #B3CFE5;
+        /* to use in Buttons Links Icons Hover states */
+        --color-mutedMediumBlue: #4A7FA7;
+        /* to use in Secondary backgrounds Card headers Navbar color Strong accent text */
+        --color-steelBlue: #1A3D63;
+        /* Text on dark backgrounds Light mode background Card background */
+        --color-frostWhite: #F6FAFD;
+
+        /* to use in headings */
+        --font-roboto: "Roboto", sans-serif;
+        /* to use in normal texts */
+        --font-montserrat: "Montserrat", sans-serif;
+        /* to use in send button */
+        --font-islandMoments: "Island Moments", cursive;
+
+    }
+}
+
+@layer base {
+    * {
+        @apply box-border;
+    }
+    body {
+        @apply bg-midnightBlue;
+    }
+}
+
+@theme {
+    --color-midnightBlue: var(--color-midnightBlue);
+    --font-roboto: var(--font-roboto);
+    --font-montserrat: var(--font-montserrat);
+    --font-islandMoment: var(--font-islandMoments);
+
+    --color-skyBlue: var(--color-skyBlue);
+    --color-mutedMediumBlue: var(--color-mutedMediumBlue);
+    --color-steelBlue: var(--color-steelBlue);
+    --color-frostWhite: var(--color-frostWhite);
+}
+
+@layer utilities {
+    .glass-card {
+        @apply rounded-xl p-4 bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.06)] backdrop-blur-md;
+    }
+
+    @keyframes loader-core-pulse {
+        0% {
+            transform: scale(0.94);
+            opacity: 0.48;
+        }
+
+        50% {
+            transform: scale(1.06);
+            opacity: 0.95;
+        }
+
+        100% {
+            transform: scale(0.94);
+            opacity: 0.48;
+        }
+    }
+
+    @keyframes loader-ring-spin {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes loader-letter-lift {
+        0%,
+        100% {
+            transform: translateY(0);
+            opacity: 0.8;
+            text-shadow: 0 0 0 rgba(179, 207, 229, 0.0);
+        }
+
+        50% {
+            transform: translateY(-3px);
+            opacity: 1;
+            text-shadow: 0 0 16px rgba(179, 207, 229, 0.35);
+        }
+    }
+
+    @keyframes loader-line-sweep {
+        0% {
+            transform: translateX(-105%);
+        }
+
+        100% {
+            transform: translateX(210%);
+        }
+    }
+
+    @keyframes loader-status-flicker {
+        0%,
+        100% {
+            opacity: 0.55;
+            letter-spacing: 0.22em;
+        }
+
+        50% {
+            opacity: 1;
+            letter-spacing: 0.29em;
+        }
+    }
+
+    @keyframes skill-orbit {
+        0% {
+            transform: translate3d(0, 0, 0) rotate(-4deg);
+        }
+
+        50% {
+            transform: translate3d(10px, -12px, 0) rotate(4deg);
+        }
+
+        100% {
+            transform: translate3d(0, 0, 0) rotate(-4deg);
+        }
+    }
+
+    @keyframes skill-drift {
+        0% {
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+
+        50% {
+            transform: translate3d(-12px, -10px, 0) scale(1.04);
+        }
+
+        100% {
+            transform: translate3d(0, 0, 0) scale(1);
+        }
+    }
+
+    @keyframes skill-glide {
+        0% {
+            transform: translate3d(0, 0, 0) rotate(3deg);
+        }
+
+        50% {
+            transform: translate3d(8px, 12px, 0) rotate(-3deg);
+        }
+
+        100% {
+            transform: translate3d(0, 0, 0) rotate(3deg);
+        }
+    }
+
+    .floating-skill-orbit {
+        animation: skill-orbit 8.5s ease-in-out infinite;
+        will-change: transform;
+    }
+
+    .floating-skill-drift {
+        animation: skill-drift 10s ease-in-out infinite;
+        will-change: transform;
+    }
+
+    .floating-skill-glide {
+        animation: skill-glide 11.5s ease-in-out infinite;
+        will-change: transform;
+    }
+
+    .loader-core-pulse {
+        animation: loader-core-pulse 3.3s ease-in-out infinite;
+        will-change: transform, opacity;
+    }
+
+    .loader-ring-spin {
+        animation: loader-ring-spin 11s linear infinite;
+        will-change: transform;
+    }
+
+    .loader-letter-lift {
+        animation: loader-letter-lift 1.8s ease-in-out infinite;
+        will-change: transform, opacity;
+    }
+
+    .loader-line-sweep {
+        animation: loader-line-sweep 1.4s cubic-bezier(0.38, 0, 0.18, 1) infinite;
+        will-change: transform;
+    }
+
+    .loader-status-flicker {
+        animation: loader-status-flicker 2.6s ease-in-out infinite;
+        will-change: opacity, letter-spacing;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .floating-skill-orbit,
+        .floating-skill-drift,
+        .floating-skill-glide,
+        .loader-core-pulse,
+        .loader-ring-spin,
+        .loader-letter-lift,
+        .loader-line-sweep,
+        .loader-status-flicker {
+            animation: none;
+        }
+    }
+}
+
+@layer components {
+    .section-shell {
+        @apply scroll-mt-28 p-1 sm:p-2;
+    }
+
+    .section-heading {
+        @apply mb-6 space-y-1;
+    }
+
+    .section-eyebrow {
+        @apply font-montserrat text-xs font-semibold uppercase tracking-[0.2em] text-skyBlue/80;
+    }
+
+    .section-title {
+        @apply font-roboto text-3xl font-semibold leading-tight text-frostWhite sm:text-4xl;
+    }
+
+    .section-subtitle {
+        @apply text-sm text-skyBlue/85;
+    }
+}
+
+@layer components {
+    .profile-image-carousel .swiper {
+        overflow: hidden;
+    }
+
+    .profile-image-carousel .swiper.swiper-fade .swiper-slide {
+        transition: opacity 0.95s ease;
+    }
+
+    .profile-image-carousel .swiper-slide img {
+        filter: saturate(1.03) contrast(1.02);
+        transition: filter 0.8s ease;
+    }
+
+    .profile-image-carousel .swiper-slide-active img {
+        filter: saturate(1.08) contrast(1.06);
+    }
+}

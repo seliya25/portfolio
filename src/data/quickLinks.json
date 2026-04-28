@@ -1,0 +1,4 @@
+{
+    "links": ["about", "skill set", "projects", "contact"],
+    "refs": ["src/features/about", "src/features/skills", "src/features/projects", "src/features/contact"]
+}

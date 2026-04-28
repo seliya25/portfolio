@@ -1,0 +1,8 @@
+{
+    "languages": ["Java", "C++", "JS", "TS", "Python", "Dart", "SQL", "MATLAB"],
+    "frameworks": ["Flutter", "React", "Flask", "Firebase"],
+    "tools": ["Github", "Postman", "Docker"],
+    "lnIcons": ["src/assets/icons/java.png", "src/assets/icons/cpp.png", "src/assets/icons/js.png", "src/assets/icons/typescript.png", "src/assets/icons/python.png", "src/assets/icons/dart.svg", "src/assets/icons/sql.png", "src/assets/icons/matlab.png"],
+    "framIcons": ["src/assets/icons/flutter.png", "src/assets/icons/react.png", "src/assets/icons/flask.png", "src/assets/icons/firebase.png"],
+    "toolIcons": ["src/assets/icons/github.png", "src/assets/icons/postman.png", "src/assets/icons/docker.png"]
+}

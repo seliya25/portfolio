@@ -1,0 +1,5 @@
+{
+    "name": ["Github", "Linkedin"],
+    "path": ["src/assets/icons/github1.svg", "src/assets/icons/github2.svg", "src/assets/icons/linkedin.svg"],
+    "link": ["https://github.com/Dilhara11", "www.linkedin.com/in/achintha-kaveen-02b119313"]
+}
