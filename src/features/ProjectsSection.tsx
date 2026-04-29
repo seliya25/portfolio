@@ -46,7 +46,7 @@ const ProjectsSection: React.FC = () => {
 
   return (
     <section id="projects" className="section-shell" aria-label="projects">
-      {/*
+      
       <div className="section-heading">
         <p className="section-eyebrow">Selected Work</p>
         <h2 className="section-title">Projects</h2>
@@ -93,13 +93,13 @@ const ProjectsSection: React.FC = () => {
           })}
         </div>
       )}
-      */}
+     
 
-      <div className="mx-auto max-w-3xl rounded-2xl border border-mutedMediumBlue/40 bg-midnightBlue/40 px-6 py-12 text-center backdrop-blur-sm">
+      {/* <div className="mx-auto max-w-3xl rounded-2xl border border-mutedMediumBlue/40 bg-midnightBlue/40 px-6 py-12 text-center backdrop-blur-sm">
         <p className="section-eyebrow">Selected Work</p>
         <h2 className="section-title mt-2">Projects Coming Soon</h2>
         <p className="section-subtitle mt-4">I’m currently preparing this section. Check back soon for full project details.</p>
-      </div>
+      </div> */}
     </section>
   )
 }

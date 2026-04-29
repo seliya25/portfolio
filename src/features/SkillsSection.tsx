@@ -27,24 +27,24 @@ const SkillsSection: React.FC = () => {
 
   const categories = [
     {
-      title: 'Languages',
-      subtitle: 'Core programming stack',
+      title: 'Data & Analytics',
+      subtitle: 'Core analytical capabilities',
       items: skills.languages,
       icons: languageIcons,
       style: 'border-skyBlue/35 bg-skyBlue/5',
       chipStyle: 'bg-skyBlue/15 text-skyBlue',
     },
     {
-      title: 'Frameworks',
-      subtitle: 'Libraries and platforms',
+      title: 'Tools & Software',
+      subtitle: 'Platforms and productivity tools',
       items: skills.frameworks,
       icons: frameworkIcons,
       style: 'border-mutedMediumBlue/40 bg-mutedMediumBlue/8',
       chipStyle: 'bg-mutedMediumBlue/20 text-skyBlue',
     },
     {
-      title: 'Tools',
-      subtitle: 'Workflow and delivery',
+      title: 'Soft Skills',
+      subtitle: 'Leadership and collaboration',
       items: skills.tools,
       icons: toolIcons,
       style: 'border-steelBlue/50 bg-steelBlue/15',

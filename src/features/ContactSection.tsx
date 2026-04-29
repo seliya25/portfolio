@@ -86,7 +86,7 @@ export default function ContactSection() {
           ))}
 
           <a
-            href="mailto:achinthakaveen11@gmail.com"
+            href="mailto:sdewasurendra2003@gmail.com"
             className="flex items-center gap-3 rounded-xl border border-skyBlue/30 bg-skyBlue/10 px-4 py-3 text-sm font-semibold text-skyBlue transition-colors hover:bg-skyBlue/20"
           >
             <svg

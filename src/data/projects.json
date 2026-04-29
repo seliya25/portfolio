@@ -1,19 +1,64 @@
 [
     {
-        "title": "Diet Tracker to Maintain Healthy Brain",
-        "description": "A mobile app that helps users maintain a brain-healthy diet by tracking daily meals and nutrient intake. Users can log foods, follow healthier eating patterns, and support cognitive wellbeing through organized records, smart guidance, and improved dietary habits.",
-        "images": [
-            "src/assests/images/project1image1.jpeg", 
-            "src/assests/images/project1image3.jpeg", 
-            "src/assests/images/project1image4.jpeg", 
-            "src/assests/images/project1image2.jpeg", 
-            "src/assests/images/project1image5.jpeg", 
-            "src/assests/images/project1image6.jpeg"
-        ],
+        "title": "Citizen Science Field Research",
+        "description": "Led a 3-day field research project as the Head Team Leader, overseeing end-to-end planning, execution, and data analysis. Directed field activities, designed structured data collection frameworks, and applied data analysis techniques to interpret the collected primary data.",
+        "images": [],
         "tools": [
-            "Dart", 
-            "Flutter", 
-            "Firebase"
+            "Structured data collection frameworks",
+            "Data analysis techniques"
+        ]
+    },
+    {
+        "title": "Cine Lanka Premium Movie Web Platform",
+        "description": "Developed a web-based movie browsing platform that enables users to explore films currently screening in Sri Lankan cinemas and efficiently access booking information. Designed a user-friendly interface to display movie details and integrated direct booking links.",
+        "images": [],
+        "tools": [
+            "Python",
+            "Flask",
+            "HTML",
+            "CSS",
+            "Base64 encoding"
+        ]
+    },
+    {
+        "title": "AVENCO Advanced Executive Cost Intelligence Platform",
+        "description": "Developed a data-driven financial analytics platform designed to transform traditional financial statements into actionable business insights and predictive intelligence. Applied predictive analytics to forecast profit improvements and identify cost inefficiencies.",
+        "images": [],
+        "tools": [
+            "Python",
+            "Flask",
+            "Structured CSV datasets"
+        ]
+    },
+    {
+        "title": "Solar Energy Prediction - Sri Lanka",
+        "description": "Developed a data-driven model to predict solar energy generation in Sri Lanka using historical weather and environmental data. Built predictive models to support renewable energy planning and efficiency optimization.",
+        "images": [],
+        "tools": [
+            "Machine learning techniques",
+            "Data visualization tools"
+        ]
+    },
+    {
+        "title": "Car Price Prediction Sri Lanka",
+        "description": "Developed a machine learning model to predict car prices in Sri Lanka based on vehicle features (such as brand, model, year, mileage, and fuel type) and market data.",
+        "images": [],
+        "tools": [
+            "Machine learning (regression algorithms)",
+            "Data visualization tools"
+        ]
+    },
+    {
+        "title": "Policy AI System Bellose Lanka (Pvt) Ltd",
+        "description": "Developed an AI-powered system to automate the summarization and contextual adaptation of corporate policies. Implemented scenario-based logic to adapt corporate governance for initiatives like rural expansion, international exports, digital transformation, and sustainability.",
+        "images": [],
+        "tools": [
+            "Natural Language Processing (LSA and TextRank algorithms)",
+            "Generative AI models (Claude AI and Hugging Face transformers)",
+            "PyPDF2",
+            "pdfplumber",
+            "Flask",
+            "Custom CSS"
         ]
     }
 ]

@@ -9,7 +9,7 @@ export default function ProfileBIO({ name, title, bio, mobileAvatarSrc }: Profil
   return (
     <div className="space-y-4">
       <p className="font-montserrat text-sm font-medium uppercase tracking-[0.24em] text-skyBlue">
-        About me
+        I'M
       </p>
       <div className="flex items-center gap-3 sm:gap-4">
         <div className="relative shrink-0 sm:hidden" aria-hidden="true">
